@@ -26,4 +26,5 @@ Databases: MySQL, Oracle, Sqlite, Postgres, MS-SQL
 * Stores things similar to JSON data 
 * Brewers CAP properties (Consistency, Availability, Partition tolerance)
 
-Databases: MongoDB, CouchDB, Redis, BigTable, RavenDB, Cassandra, Hbase, Neo4j, 
+Databases: MongoDB, CouchDB, Redis, BigTable, RavenDB, Cassandra, Hbase, Neo4j
+
